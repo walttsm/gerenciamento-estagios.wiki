@@ -9,8 +9,9 @@ Além disso, o sistema gera declarações de bancas de estágio de forma automat
 Para o desenvolvimento desse projeto, é necessário ter instalado:
 * PHP >= 8.0.2,
 * Laravel >= 9.2
-* Node >= 18.10.0
+* Node >= 17.4.0
 * npm >= 8.19.2 
 * docker >= 20.10.18
+* MySQL >= 5.7
 
 O restante dessa wiki se dedicará à configuração do ambiente de desenvolvimento e configuração básica de um servidor com ubuntu server para deploy do projeto. 
